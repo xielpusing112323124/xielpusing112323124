@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "login": "xielpusing112323124",
+  "seed": "#CD7752",
+  "seedFromAvatar": true,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Xiel",
+    "subtitle": "Developer · SEO Specialist · Automation Engineer",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Jakarta"
+      },
+      {
+        "icon": "code",
+        "label": "Python · JavaScript"
+      },
+      {
+        "icon": "star",
+        "label": "Digital Entrepreneur"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Independent Developer & Digital Entrepreneur"
+      },
+      {
+        "icon": "code",
+        "label": "Full-Stack Development & Intelligent Automation"
+      },
+      {
+        "icon": "rocket_launch",
+        "label": "2+ Years of Experience in SEO & Digital Growth"
+      },
+      {
+        "icon": "data_table",
+        "label": "Web Infrastructure & Server Management"
+      },
+      {
+        "icon": "web",
+        "label": "Building XManhwa, XNawala & XDigital"
+      },
+      {
+        "icon": "public",
+        "label": "Turning Ideas into Scalable Digital Products"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "LANGUAGES",
+        "items": [
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:php",
+            "label": "PHP"
+          },
+          {
+            "icon": "brand:kotlin",
+            "label": "Kotlin"
+          },
+          {
+            "icon": "brand:cplusplus",
+            "label": "C++"
+          },
+          {
+            "icon": "brand:html5",
+            "label": "HTML5"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS3"
+          }
+        ]
+      },
+      {
+        "title": "FRAMEWORKS",
+        "items": [
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:nextdotjs",
+            "label": "NextJS"
+          },
+          {
+            "icon": "brand:nodedotjs",
+            "label": "NodeJS"
+          },
+          {
+            "icon": "brand:tailwindcss",
+            "label": "TailwindCSS"
+          }
+        ]
+      },
+      {
+        "title": "DATABASE",
+        "items": [
+          {
+            "icon": "brand:mysql",
+            "label": "MySQL"
+          },
+          {
+            "icon": "brand:sqlite",
+            "label": "SQLite"
+          }
+        ]
+      },
+      {
+        "title": "INFRASTRUCTURE",
+        "items": [
+          {
+            "icon": "brand:linux",
+            "label": "Linux"
+          },
+          {
+            "icon": "brand:nginx",
+            "label": "Nginx"
+          },
+          {
+            "icon": "brand:apache",
+            "label": "Apache"
+          },
+          {
+            "icon": "brand:soundcloud",
+            "label": "Cloudflare"
+          },
+          {
+            "icon": "360",
+            "label": "aaPanel"
+          },
+          {
+            "icon": "brand:cpanel",
+            "label": "cPanel"
+          },
+          {
+            "icon": "deployed_code",
+            "label": "WHM"
+          }
+        ]
+      },
+      {
+        "title": "DEVELOPMENT TOOLS",
+        "items": [
+          {
+            "icon": "brand:github",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:github",
+            "label": "GitHub"
+          },
+          {
+            "icon": "code",
+            "label": "VS Code"
+          },
+          {
+            "icon": "brand:postman",
+            "label": "Postman"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [
+      "tiny-weather",
+      "echo-bot",
+      "dotfiles",
+      "pixel-garden"
+    ],
+    "overrides": {
+      "tiny-weather": {
+        "text": ""
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/xielbbb"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/users/901303670761742367"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://example.com",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/xielpusing112323124?tab=repositories",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}
