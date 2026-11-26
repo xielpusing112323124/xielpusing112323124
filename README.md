@@ -8,10 +8,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/xielpusing112323124/xielpusing112323124"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-xielpusing112323124-dark.svg"><img src="assets/project-xielpusing112323124-light.svg" width="49%" alt="xielpusing112323124"></picture></a>&nbsp;<a href="https://github.com/xielpusing112323124/my-green-garden"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-my-green-garden-dark.svg"><img src="assets/project-my-green-garden-light.svg" width="49%" alt="my-green-garden"></picture></a>
-
-<a href="https://github.com/xielpusing112323124/blist"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-blist-dark.svg"><img src="assets/project-blist-light.svg" width="49%" alt="blist"></picture></a>&nbsp;<a href="https://github.com/xielpusing112323124/reddxz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-reddxz-dark.svg"><img src="assets/project-reddxz-light.svg" width="49%" alt="reddxz"></picture></a>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>

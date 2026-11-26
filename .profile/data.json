@@ -1,0 +1,263 @@
+{
+ "key": "516791f4",
+ "stars": 0,
+ "contributions": 644,
+ "repos": 14,
+ "followers": 0,
+ "languages": [
+  [
+   "JavaScript",
+   539005
+  ],
+  [
+   "HTML",
+   57693
+  ],
+  [
+   "CSS",
+   42556
+  ],
+  [
+   "TypeScript",
+   31705
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 5,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": true
+   },
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 0,
+  "longest": 50
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "xiel.is-a.ceo",
+   "url": "https://github.com/xielpusing112323124/xiel.is-a.ceo",
+   "text": "Free subdomain registry for is-a.ceo. Claim yourname.is-a.ceo with a pull request - JSON in, DNSControl out, pushed to Cloudflare by CI",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "gobiz-payment",
+   "url": "https://github.com/xielpusing112323124/gobiz-payment",
+   "text": "Modul Node.js untuk berinteraksi dengan API GoBiz (GoPay Merchant) — memungkinkan pengambilan riwayat transaksi dan pemantauan pembayaran masuk secara real-time menggunakan polling otomatis.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Claude-BugHunter",
+   "url": "https://github.com/xielpusing112323124/Claude-BugHunter",
+   "text": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Ramadhan-Code-Fest-2026",
+   "url": "https://github.com/xielpusing112323124/Ramadhan-Code-Fest-2026",
+   "text": "Event IMPHNEN Ramadhan Code Fest 2026",
+   "fork": true,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "xielpusing112323124",
+   "url": "https://github.com/xielpusing112323124/xielpusing112323124",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "my-green-garden",
+   "url": "https://github.com/xielpusing112323124/my-green-garden",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "blist",
+   "url": "https://github.com/xielpusing112323124/blist",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "reddxz",
+   "url": "https://github.com/xielpusing112323124/reddxz",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "NekoFlix",
+   "url": "https://github.com/xielpusing112323124/NekoFlix",
+   "text": "Introducing Nekoflix, your all-in-one destination for anime and manga enthusiasts! With Nekoflix, users can seamlessly stream their favorite anime and dive into captivating manga series, all without interruptions and completely free of charge. Our sleek and user-friendly interface ensures a delightful experience",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "vega-app",
+   "url": "https://github.com/xielpusing112323124/vega-app",
+   "text": "Movies and Series streaming app.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "PoopDL",
+   "url": "https://github.com/xielpusing112323124/PoopDL",
+   "text": "PoopHD Video Downloader & Streaming",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "SXMovie",
+   "url": "https://github.com/xielpusing112323124/SXMovie",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "lsg",
+   "url": "https://github.com/xielpusing112323124/lsg",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "pusing",
+   "url": "https://github.com/xielpusing112323124/pusing",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
